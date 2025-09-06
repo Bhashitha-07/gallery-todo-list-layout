@@ -1,0 +1,25 @@
+/* Gallery grid - 3 images per row */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 images in each row */
+  gap: 15px;
+  justify-items: center;
+  padding: 20px;
+}
+
+/* Images inside gallery */
+.gallery img {
+  width: 100%;
+  max-width: 250px;   /* Prevent very large images */
+  height: 200px;      /* Fixed height */
+  object-fit: cover;  /* Nicely cropped */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover effect */
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
